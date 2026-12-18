@@ -1,0 +1,9 @@
+/catalog.json
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/audio/*
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
