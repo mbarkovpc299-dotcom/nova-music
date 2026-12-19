@@ -297,6 +297,70 @@
   .toast { position: fixed; left:50%; bottom: 100px; transform: translateX(-50%) translateY(10px); background: var(--surf-3); border:1px solid var(--line-2); color: var(--ink); padding: 10px 18px; border-radius: 11px; font-size: 13.5px; opacity:0; pointer-events:none; transition: .2s ease; z-index: 80; box-shadow: 0 8px 24px rgba(0,0,0,.3); }
   .toast.show { opacity:1; transform: translateX(-50%) translateY(0); }
 
+  /* ---------- account / modals / import ---------- */
+  .avatar { border: 0; padding: 0; cursor: pointer; font: inherit; font-weight: 800; }
+  .avatar.guest { background: var(--surf-2); color: var(--dim); border: 1px solid var(--line); }
+  .modal { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 16px; background: rgba(0,0,0,.55); opacity: 0; pointer-events: none; transition: opacity .18s ease; }
+  .modal.show { opacity: 1; pointer-events: auto; }
+  .modal-card { width: 100%; max-width: 460px; max-height: 92vh; overflow: auto; background: var(--surf); border: 1px solid var(--line-2); border-radius: 18px; padding: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.45); transform: translateY(8px) scale(.98); transition: transform .18s ease; }
+  .modal.show .modal-card { transform: none; }
+  .modal-card.wide { max-width: 620px; }
+  .modal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .modal-head h3 { margin: 0; font-size: 19px; letter-spacing: -.01em; }
+  .modal-head .x { margin-left: auto; width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; color: var(--dim); }
+  .modal-head .x:hover { background: var(--hover); color: var(--ink); }
+  .modal-sub { color: var(--dim); font-size: 13.5px; margin: 0 0 16px; line-height: 1.5; }
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; }
+  .field input, .field textarea, .field select { width: 100%; background: var(--surf-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; color: var(--ink); font: inherit; font-size: 14px; outline: none; }
+  .field textarea { min-height: 130px; resize: vertical; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.5; }
+  .field input:focus, .field textarea:focus, .field select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--sel); }
+  .form-err { color: var(--red, #f07c7c); font-size: 13px; margin: -4px 0 12px; min-height: 0; }
+  .modal-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+  .modal-actions .btn { padding: 10px 16px; font-size: 14px; }
+  .modal-actions .btn[disabled] { opacity: .55; cursor: default; }
+  .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--surf-2); border: 1px solid var(--line); border-radius: 11px; padding: 4px; margin-bottom: 16px; }
+  .auth-tabs button { padding: 8px; border-radius: 8px; font-weight: 600; font-size: 13.5px; color: var(--dim); }
+  .auth-tabs button.on { background: var(--accent); color: var(--accent-ink); }
+  .imp-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 14px; }
+  .imp-tabs button { padding: 7px 12px; border-radius: 9px; font-size: 13px; font-weight: 600; color: var(--dim); border: 1px solid var(--line); background: var(--surf-2); }
+  .imp-tabs button.on { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+  .imp-pane { display: none; }
+  .imp-pane.on { display: block; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.5; margin: 8px 0 0; }
+  .drop { border: 1.5px dashed var(--line-2); border-radius: 12px; padding: 18px; text-align: center; color: var(--dim); font-size: 13.5px; cursor: pointer; }
+  .drop:hover, .drop.over { border-color: var(--accent); color: var(--accent); }
+  .imp-preview { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .imp-preview .ip-title { padding: 10px 12px; background: var(--surf-2); font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .imp-preview .ip-title small { font-weight: 500; color: var(--muted); font-size: 12px; }
+  .ip-list { max-height: 230px; overflow: auto; padding: 6px; }
+  .ip-row { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 8px; font-size: 13px; }
+  .ip-row:hover { background: var(--hover); }
+  .ip-row .ip-name { min-width: 0; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ip-row .ip-name b { font-weight: 600; color: var(--ink); }
+  .ip-row .ip-name span { color: var(--muted); }
+  .ip-row .ip-st { font-size: 11px; font-weight: 700; letter-spacing: .04em; padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
+  .ip-row .ip-st.ok { background: var(--accent-soft); color: var(--accent); }
+  .ip-row .ip-st.no { background: var(--surf-2); color: var(--muted); }
+  .imp-summary { padding: 10px 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); display: flex; align-items: center; gap: 10px; justify-content: space-between; flex-wrap: wrap; }
+  .imp-summary b { color: var(--ink); }
+  .pl-item .pl-count { margin-left: auto; font-size: 11.5px; color: var(--muted); }
+  .pl-del { margin-left: 4px; width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; color: var(--muted); }
+  .pl-del:hover { color: var(--red, #f07c7c); background: var(--hover); }
+  .pl-del svg { width: 15px; height: 15px; }
+  .side-account { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 11px; background: var(--surf-2); border: 1px solid var(--line); margin-bottom: 10px; }
+  .side-account .sa-av { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-hi)); color: var(--accent-ink); display: grid; place-items: center; font-weight: 800; flex: 0 0 auto; }
+  .side-account .sa-meta { min-width: 0; flex: 1; }
+  .side-account .sa-name { font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .side-account .sa-email { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .side-account button { font-size: 12px; color: var(--accent); font-weight: 600; }
+  .sync-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--muted); margin-right: 5px; }
+  .sync-dot.on { background: var(--accent); }
+  .pl-cover.default { display: grid; place-items: center; background: linear-gradient(135deg, var(--accent-soft), var(--surf-3)); color: var(--accent); font-weight: 800; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 6px; background: var(--surf-2); color: var(--dim); border: 1px solid var(--line); }
+  .badge.ok { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-line); }
+  .pl-note { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+
   /* ---------- responsive ---------- */
   @media (max-width: 980px) {
     .app { grid-template-columns: 1fr; }
@@ -348,15 +412,22 @@
         </button>
       </nav>
       <div class="playlists">
-        <div class="nav-label">Плейлисты</div>
-        <div id="pl-nav"></div>
-        <button class="nav-btn" data-action="nav" data-view="catalog" style="margin-top:6px">
+        <div class="nav-label">Мои плейлисты</div>
+        <div id="my-pl-nav"></div>
+        <button class="nav-btn" data-action="open-import" style="color:var(--accent)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4m0 0L7 9m5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+          Импорт плейлиста
+        </button>
+        <button class="nav-btn" data-action="nav" data-view="catalog" style="margin-top:2px">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
           Все треки
         </button>
+        <div class="nav-label" style="margin-top:10px">Плейлисты Nova</div>
+        <div id="pl-nav"></div>
       </div>
       <div class="sidebar-foot">
-        <div class="side-meta">Nova Музыка · облачный каталог.<br>Фирменная тема Nova</div>
+        <div id="side-account"></div>
+        <div class="side-meta"><span class="sync-dot" id="sync-dot"></span><span id="sync-text">Гостевой режим · данные в браузере</span></div>
       </div>
     </aside>
 
@@ -370,7 +441,7 @@
         </div>
         <button class="icon-btn" id="theme-btn" data-action="theme" aria-label="Тема" title="Тема оформления"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 0 18c-4 0-7-3-7-8s3.4-9 7-10Z" opacity=".6"/><path d="M12 3c3.6 1 6 3.9 6 9s-2.4 8-6 9"/></svg></button>
         <button class="icon-btn" data-action="queue" aria-label="Очередь" title="Очередь"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h13M3 12h13M3 18h9"/><path d="M19 10v8M15 14h8"/></svg></button>
-        <div class="avatar" title="Профиль">N</div>
+        <button class="avatar guest" id="avatar" data-action="open-account" title="Личный кабинет" aria-label="Личный кабинет">N</button>
       </header>
 
       <div class="content" id="view"></div>
@@ -440,6 +511,47 @@
     <div class="qd-foot"><button data-action="clear-queue">Очистить очередь</button></div>
   </aside>
 
+  <!-- account modal -->
+  <div class="modal" id="account-modal" role="dialog" aria-modal="true" aria-label="Личный кабинет">
+    <div class="modal-card">
+      <div class="modal-head"><h3 id="acc-title">Личный кабинет</h3><button class="x" data-action="close-modal" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+      <div id="acc-body"></div>
+    </div>
+  </div>
+
+  <!-- import modal -->
+  <div class="modal" id="import-modal" role="dialog" aria-modal="true" aria-label="Импорт плейлиста">
+    <div class="modal-card wide">
+      <div class="modal-head"><h3>Импорт плейлиста</h3><button class="x" data-action="close-modal" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+      <p class="modal-sub">Перенесите плейлист с другой платформы в свой личный кабинет. Треки, которые есть в каталоге Nova, сразу станут доступны для прослушивания; остальные сохранятся в списке как «нет в каталоге».</p>
+      <div class="imp-tabs" id="imp-tabs">
+        <button data-itab="link" class="on">Ссылка</button>
+        <button data-itab="text">Текст / список</button>
+        <button data-itab="file">Файл</button>
+      </div>
+      <div class="imp-pane on" id="pane-link">
+        <div class="field"><label for="imp-url">Ссылка на публичный плейлист</label><input id="imp-url" type="url" placeholder="https://music.apple.com/… или https://www.deezer.com/playlist/…"></div>
+        <p class="hint">Сейчас автоматически читаются ссылки Apple Music и Deezer. Для Spotify, Яндекс Музыки, YouTube и VK используйте вкладки «Текст / список» или «Файл».</p>
+      </div>
+      <div class="imp-pane" id="pane-text">
+        <div class="field"><label for="imp-text">Список треков — по одному в строке: Исполнитель — Название</label><textarea id="imp-text" placeholder="Nova Sound — Aurora Drift&#10;Mira Vale — Night Drive"></textarea></div>
+        <p class="hint">Подойдёт и формат «Название — Исполнитель» (как в экспорте Spotify): строки со ссылками и мусор пропускаются.</p>
+      </div>
+      <div class="imp-pane" id="pane-file">
+        <div class="drop" id="imp-drop" tabindex="0">Перетащите файл сюда или нажмите, чтобы выбрать<br><small style="color:var(--muted)">CSV, TXT, M3U/M3U8, JSON</small></div>
+        <input type="file" id="imp-file" accept=".csv,.txt,.m3u,.m3u8,.json,text/plain,text/csv,application/json" style="display:none">
+        <p class="hint">CSV: колонки «Исполнитель, Название» или «Название, Исполнитель» (с заголовком или без). M3U — #EXTINF. JSON — массив объектов {title, artist} или экспорт Spotify.</p>
+      </div>
+      <div class="field" style="margin-top:12px"><label for="imp-title">Название плейлиста в вашем кабинете</label><input id="imp-title" type="text" placeholder="Например: Мой дорожный плейлист" maxlength="120"></div>
+      <div class="form-err" id="imp-err"></div>
+      <div class="modal-actions">
+        <button class="btn primary" id="imp-go" data-action="import-go"><span class="imp-go-label">Импортировать</span></button>
+        <button class="btn ghost" data-action="close-modal">Отмена</button>
+      </div>
+      <div id="imp-result"></div>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
 <script>
@@ -458,7 +570,14 @@ const STATE = {
   hasSearched: false,
   vol: 0.8,
   muted: false,
-  theme: { mode: "dark", accent: "nova", custom: "#56d8c4" }
+  theme: { mode: "dark", accent: "nova", custom: "#56d8c4" },
+  user: null,          // {id, email, name} или null
+  token: null,         // токен сессии (облачный аккаунт)
+  userPlaylists: [],   // личные плейлисты пользователя (мои импорты)
+  pendingImport: null, // импорт, который ждёт входа в аккаунт
+  impItems: null,      // текущий результат импорта (превью)
+  impMeta: null,       // {title, platform, sourceUrl}
+  impTab: "link"
 };
 const LISTS = {}; // listKey -> array of track ids
 const ACCENTS = {
@@ -474,7 +593,9 @@ const LS = {
   liked: "nova_music_liked",
   history: "nova_music_history",
   theme: "nova_music_theme",
-  vol: "nova_music_volume"
+  vol: "nova_music_volume",
+  token: "nova_music_token",
+  userPl: "nova_music_user_playlists"
 };
 const $ = s => document.querySelector(s);
 const audio = new Audio();
@@ -489,16 +610,445 @@ function lsSet(key, val){ try { localStorage.setItem(key, JSON.stringify(val)); 
     const h = lsGet(LS.history, []); STATE.history = new Set(Array.isArray(h)?h:[]);
     const th = lsGet(LS.theme, null); if(th && th.mode) STATE.theme = Object.assign({}, STATE.theme, th);
     const v = lsGet(LS.vol, 0.8); STATE.vol = typeof v==="number" ? v : 0.8;
+    const up = lsGet(LS.userPl, []); STATE.userPlaylists = Array.isArray(up) ? up : [];
+    const t = lsGet(LS.token, null); STATE.token = (typeof t==="string" && /^[a-f0-9]{64}$/.test(t)) ? t : null;
   } catch(e) {}
 })();
 
 /* ================= helpers ================= */
 function trackById(id){ return STATE.cat ? STATE.cat.tracks.find(t=>t.id===id) : null; }
+function myPlaylistById(id){ return STATE.userPlaylists.find(p=>p.id===id) || null; }
+function allPlaylists(){ return (STATE.cat && STATE.cat.playlists || []).concat(STATE.userPlaylists); }
+function findPlaylist(id){ return allPlaylists().find(p=>p.id===id) || null; }
+function playlistMatchedIds(p){
+  if(p && Array.isArray(p.items)) return p.items.filter(it=>it.matched && trackById(it.trackId)).map(it=>it.trackId);
+  return (p && p.trackIds) || [];
+}
+function playlistCoverHtml(p, cls){
+  if(p && p.cover) return `<img src="${escapeHtml(p.cover)}" alt="" loading="lazy">`;
+  const letter = escapeHtml(String((p && p.title || "?").trim().charAt(0).toUpperCase() || "?"));
+  return `<span class="pl-cover default ${cls||""}" style="width:100%;height:100%;font-weight:800">${letter}</span>`;
+}
 function fmtDur(s){ s = Math.max(0, Math.round(+s||0)); const m = Math.floor(s/60), r = s%60; return m+":"+(r<10?"0":"")+r; }
 function escapeHtml(str){ return String(str==null?"":str).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove("show"), 2200); }
 
 function registerList(key, ids){ LISTS[key] = ids.slice(); }
+
+/* ================= API (облачный аккаунт) ================= */
+async function api(action, opts = {}){
+  const { method = "GET", body, token } = opts;
+  const headers = { "Content-Type": "application/json" };
+  if (token) headers["Authorization"] = "Bearer " + token;
+  let r;
+  try {
+    r = await fetch("/api/nm?action=" + encodeURIComponent(action), { method, headers, body: body===undefined ? undefined : JSON.stringify(body), cache: "no-store" });
+  } catch(e){
+    return { ok: false, error: "Нет соединения с сервером" };
+  }
+  let data = null;
+  try { data = await r.json(); } catch(e){}
+  if (!data) return { ok: false, error: "Сервер вернул пустой ответ (HTTP " + r.status + ")" };
+  return data;
+}
+
+function setToken(t){ STATE.token = t || null; lsSet(LS.token, STATE.token); }
+
+function myStatePayload(){
+  return {
+    likes: [...STATE.liked],
+    history: [...STATE.history],
+    playlists: STATE.userPlaylists,
+    imports: []
+  };
+}
+
+let _syncTimer = null, _syncing = false;
+function scheduleSync(){
+  if (!STATE.user) return;
+  if (_syncTimer) clearTimeout(_syncTimer);
+  _syncTimer = setTimeout(()=>cloudPush(), 800);
+}
+async function cloudPush(force=true){
+  if (!STATE.user || !STATE.token) return;
+  if (_syncing && !force) return;
+  _syncing = true;
+  const res = await api("state", { method: "PUT", token: STATE.token, body: { state: myStatePayload() } });
+  _syncing = false;
+  const dot = $("#sync-dot"), txt = $("#sync-text");
+  if (res && res.ok) {
+    if (dot) dot.classList.add("on");
+    if (txt) txt.textContent = "Синхронизировано с облаком";
+  } else if (res && res.error === "Нужно войти в аккаунт") {
+    setToken(null); STATE.user = null; renderAccountUI();
+    toast("Сессия истекла — войдите снова");
+  } else if (res && res.error) {
+    toast("Не удалось сохранить в облако: " + res.error);
+  }
+}
+
+async function cloudPull(){
+  const res = await api("state", { token: STATE.token });
+  if (res && res.ok && res.state) {
+    const s = res.state;
+    STATE.liked = new Set(s.likes || []);
+    STATE.history = new Set(s.history || []);
+    STATE.userPlaylists = Array.isArray(s.playlists) ? s.playlists : [];
+    lsSet(LS.liked, [...STATE.liked]); lsSet(LS.history, [...STATE.history]); lsSet(LS.userPl, STATE.userPlaylists);
+    const dot = $("#sync-dot"), txt = $("#sync-text");
+    if (dot) dot.classList.add("on");
+    if (txt) txt.textContent = "Синхронизировано с облаком";
+    return true;
+  }
+  if (res && res.error === "Нужно войти в аккаунт") { setToken(null); STATE.user = null; renderAccountUI(); }
+  return false;
+}
+
+async function doLogin(email, password){
+  const res = await api("login", { method: "POST", body: { email, password } });
+  if (!res.ok) return res.error || "Неверный e-mail или пароль";
+  setToken(res.token); STATE.user = res.user;
+  await cloudPull();
+  await flushPendingImport();
+  renderAccountUI(); render(); openAccount(false);
+  return null;
+}
+async function doRegister(name, email, password){
+  const res = await api("register", { method: "POST", body: { name, email, password } });
+  if (!res.ok) return res.error || "Не удалось зарегистрироваться";
+  setToken(res.token); STATE.user = res.user;
+  // если в гостевом режиме накопились лайки/плейлисты — переносим в облако
+  await cloudPush();
+  await flushPendingImport();
+  renderAccountUI(); render(); openAccount(false);
+  return null;
+}
+async function flushPendingImport(){
+  if (!STATE.pendingImport) return false;
+  const p = STATE.pendingImport; STATE.pendingImport = null;
+  STATE.impItems = null; STATE.impMeta = null;
+  await commitImport(p.meta, p.items, p.platform);
+  const box = $("#imp-result"); if (box) box.innerHTML = "";
+  const go = $("#imp-go"); if (go) { go.disabled = false; go.querySelector(".imp-go-label").textContent = "Импортировать"; }
+  const err = $("#imp-err"); if (err) err.textContent = "";
+  return true;
+}
+async function doLogout(){
+  if (STATE.token) await api("logout", { method: "POST", token: STATE.token });
+  setToken(null); STATE.user = null;
+  STATE.liked = new Set(); STATE.history = new Set(); STATE.userPlaylists = [];
+  lsSet(LS.liked, []); lsSet(LS.history, []); lsSet(LS.userPl, []);
+  $("#sync-dot").classList.remove("on"); $("#sync-text").textContent = "Гостевой режим · данные в браузере";
+  renderAccountUI(); render();
+  if ($("#account-modal").classList.contains("show")) renderAccountBody("login");
+  toast("Вы вышли из аккаунта");
+}
+
+function renderAccountUI(){
+  const av = $("#avatar"), acc = $("#side-account"), dot = $("#sync-dot"), txt = $("#sync-text");
+  if (STATE.user) {
+    const letter = escapeHtml((STATE.user.name || STATE.user.email || "U").trim().charAt(0).toUpperCase());
+    av.classList.remove("guest"); av.textContent = letter; av.title = STATE.user.email;
+    acc.innerHTML = `<span class="sa-av">${letter}</span><span class="sa-meta"><span class="sa-name">${escapeHtml(STATE.user.name)}</span><span class="sa-email">${escapeHtml(STATE.user.email)}</span></span><button data-action="logout">Выйти</button>`;
+    dot.classList.add("on"); txt.textContent = "Облачный аккаунт · синхронизация";
+  } else {
+    av.classList.add("guest"); av.textContent = "N"; av.title = "Войти в личный кабинет";
+    acc.innerHTML = `<span class="sa-meta"><span class="sa-name">Гостевой режим</span><span class="sa-email">Войдите, чтобы сохранять плейлисты в облаке</span></span>`;
+    dot.classList.remove("on"); txt.textContent = "Гостевой режим · данные в браузере";
+  }
+}
+
+async function cloudInit(){
+  if (!STATE.token) { renderAccountUI(); return; }
+  const res = await api("me", { token: STATE.token });
+  if (res && res.ok && res.user) {
+    STATE.user = res.user;
+    await cloudPull();
+  } else if (res && res.ok) {
+    setToken(null);
+  }
+  renderAccountUI();
+}
+
+/* ================= account modal ================= */
+function openAccount(open=true){
+  const m = $("#account-modal");
+  if (!open) { m.classList.remove("show"); return; }
+  renderAccountBody("login");
+  m.classList.add("show");
+}
+function renderAccountBody(tab){
+  const body = $("#acc-body");
+  if (STATE.user) {
+    $("#acc-title").textContent = "Личный кабинет";
+    const my = STATE.userPlaylists;
+    const matched = my.reduce((s,p)=>s + (p.items||[]).filter(i=>i.matched).length, 0);
+    const total = my.reduce((s,p)=>s + (p.items||[]).length, 0);
+    body.innerHTML = `
+      <p class="modal-sub">Вы вошли как <b style="color:var(--ink)">${escapeHtml(STATE.user.email)}</b>. Избранное, история и импортированные плейлисты хранятся в облаке и доступны с любого устройства.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px">
+        <div class="card" style="cursor:default;text-align:center;padding:12px 6px"><div style="font-size:22px;font-weight:800;color:var(--accent)">${my.length}</div><div style="font-size:12px;color:var(--muted)">плейлистов</div></div>
+        <div class="card" style="cursor:default;text-align:center;padding:12px 6px"><div style="font-size:22px;font-weight:800;color:var(--accent)">${total}</div><div style="font-size:12px;color:var(--muted)">треков импортировано</div></div>
+        <div class="card" style="cursor:default;text-align:center;padding:12px 6px"><div style="font-size:22px;font-weight:800;color:var(--accent)">${matched}</div><div style="font-size:12px;color:var(--muted)">найдено в каталоге</div></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn primary" data-action="open-import">Импортировать плейлист</button>
+        <button class="btn ghost" data-action="logout">Выйти</button>
+      </div>`;
+    return;
+  }
+  $("#acc-title").textContent = "Личный кабинет";
+  const isReg = tab === "register";
+  body.innerHTML = `
+    <p class="modal-sub">Войдите или создайте аккаунт — импортированные плейлисты, избранное и история будут храниться в облаке Nova и синхронизироваться между устройствами.</p>
+    <div class="auth-tabs" id="auth-tabs">
+      <button data-atab="login" class="${isReg?"":"on"}">Вход</button>
+      <button data-atab="register" class="${isReg?"on":""}">Регистрация</button>
+    </div>
+    <form id="auth-form" autocomplete="on">
+      ${isReg ? `<div class="field"><label for="af-name">Имя (необязательно)</label><input id="af-name" type="text" maxlength="60" placeholder="Как вас показывать"></div>` : ""}
+      <div class="field"><label for="af-email">E-mail</label><input id="af-email" type="email" required placeholder="you@example.com" autocomplete="email"></div>
+      <div class="field"><label for="af-pass">Пароль</label><input id="af-pass" type="password" required minlength="6" placeholder="${isReg?"Минимум 6 символов":"Ваш пароль"}" autocomplete="${isReg?"new-password":"current-password"}"></div>
+      <div class="form-err" id="af-err"></div>
+      <div class="modal-actions">
+        <button class="btn primary" type="submit" id="af-submit">${isReg?"Создать аккаунт":"Войти"}</button>
+        <button class="btn ghost" type="button" data-action="close-modal">Позже</button>
+      </div>
+    </form>`;
+  const form = $("#auth-form");
+  form.addEventListener("submit", async (e)=>{
+    e.preventDefault();
+    const email = $("#af-email").value.trim(), pass = $("#af-pass").value;
+    const name = isReg ? ($("#af-name")?.value || "").trim() : "";
+    const err = $("#af-err"), btn = $("#af-submit");
+    err.textContent = "";
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = "Введите корректный e-mail"; return; }
+    if (pass.length < 6) { err.textContent = "Пароль должен быть не короче 6 символов"; return; }
+    btn.disabled = true; btn.textContent = isReg ? "Создаём…" : "Входим…";
+    const problem = isReg ? await doRegister(name, email, pass) : await doLogin(email, pass);
+    btn.disabled = false; btn.textContent = isReg ? "Создать аккаунт" : "Войти";
+    if (problem) { err.textContent = problem; }
+  });
+}
+
+/* ================= import ================= */
+function openImport(){
+  if (!STATE.cat) return;
+  STATE.impItems = null; STATE.impMeta = null;
+  $("#imp-err").textContent = "";
+  $("#imp-result").innerHTML = "";
+  $("#imp-url").value = ""; $("#imp-text").value = ""; $("#imp-title").value = "";
+  $("#imp-go").disabled = false; $("#imp-go").querySelector(".imp-go-label").textContent = "Импортировать";
+  switchImpTab(STATE.impTab || "link");
+  $("#import-modal").classList.add("show");
+}
+function switchImpTab(tab){
+  STATE.impTab = tab;
+  document.querySelectorAll("#imp-tabs button").forEach(b=>b.classList.toggle("on", b.dataset.itab===tab));
+  ["link","text","file"].forEach(t=>$("#pane-"+t).classList.toggle("on", t===tab));
+  resetImportPreview();
+}
+function resetImportPreview(){
+  STATE.impItems = null; STATE.impMeta = null;
+  $("#imp-result").innerHTML = ""; $("#imp-err").textContent = "";
+  const go = $("#imp-go"); go.disabled = false; go.querySelector(".imp-go-label").textContent = "Импортировать";
+}
+function csvParse(text){
+  const rows = [];
+  let row = [], cur = "", q = false;
+  for (let i=0;i<text.length;i++){
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i+1] === '"') { cur += '"'; i++; } else q = false; }
+      else cur += c;
+    } else if (c === '"') q = true;
+    else if (c === ',' || c === ';' || c === '\t' || c === '|') { row.push(cur); cur = ""; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i+1] === '\n') i++; row.push(cur); cur = ""; if (row.some(x=>x.trim()!=="")) rows.push(row); row = []; }
+    else cur += c;
+  }
+  if (cur !== "" || row.length) { row.push(cur); if (row.some(x=>x.trim()!=="")) rows.push(row); }
+  return rows.map(r=>r.map(x=>x.trim()));
+}
+function parseExportText(text, filename){
+  const lower = (filename || "").toLowerCase();
+  const t = text.replace(/^\uFEFF/, "");
+  if (lower.endsWith(".json") || /^\s*[\[{]/.test(t)) {
+    try {
+      const d = JSON.parse(t);
+      // 1) массив треков {title, artist} / {name, artists}
+      const arr = Array.isArray(d) ? d : (Array.isArray(d.tracks) ? d.tracks : (Array.isArray(d.items) ? d.items : []));
+      if (arr.length) {
+        const rows = arr.map(x=>{
+          if (!x || typeof x !== "object") return null;
+          const y = (x.track && typeof x.track === "object") ? x.track : x; // экспорт Spotify: {track:{name, artists:[…]}}
+          let title = y.title || y.name || y.trackName || (typeof y.track === "string" ? y.track : "") || "";
+          let artist = y.artist || y.artists || y.artistName || y.albumArtists || y.subtitle || "";
+          if (Array.isArray(artist)) artist = artist.map(a=> (typeof a === "string" ? a : (a && (a.name || a.title)) || "")).filter(Boolean).join(", ");
+          else if (artist && typeof artist === "object") artist = artist.name || "";
+          return { title: String(title||"").trim(), artist: String(artist||"").trim() };
+        }).filter(x=>x && x.title);
+        const plTitle = (!Array.isArray(d) && d && typeof d === "object" && typeof d.name === "string") ? d.name : "";
+        if (rows.length) return { title: plTitle, platform: "json", rows };
+      }
+      // 2) один плейлист {name, tracks:[...]}
+      if (d && typeof d === "object" && Array.isArray(d.tracks) && d.tracks.length) {
+        // уже обработано выше — сюда не попадём
+      }
+      const tracks = d && d.tracks && Array.isArray(d.tracks.items) ? d.tracks.items : null; // Spotify-подобный экспорт
+      if (tracks) {
+        const rows = tracks.map(it=>{
+          const tr = it.track || it;
+          return { title: String(tr.name || tr.title || "").trim(), artist: String((tr.artists || []).map(a=>a.name||"").join(", ") || tr.artist || "").trim() };
+        }).filter(x=>x.title);
+        if (rows.length) return { title: String(d.name || ""), platform: "json", rows };
+      }
+    } catch(e) { /* дальше как текст */ }
+  }
+  if (lower.endsWith(".m3u") || lower.endsWith(".m3u8") || /^#EXTM3U/i.test(t)) {
+    const rows = [];
+    const lines = t.split(/\r?\n/);
+    let curTitle = "", curArtist = "";
+    for (const raw of lines) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (/^#EXTINF:/i.test(line)) {
+        const m = /,(.+)$/.exec(line);
+        if (m) {
+          const s = m[1].trim();
+          const mm = /^(.+?)\s+[-–—]\s+(.+)$/.exec(s);
+          if (mm) { curArtist = mm[1].trim(); curTitle = mm[2].trim(); } else { curArtist = ""; curTitle = s; }
+        }
+      } else if (!/^#/.test(line)) {
+        if (curTitle) { rows.push({ title: curTitle, artist: curArtist }); curTitle = ""; curArtist = ""; }
+      }
+    }
+    if (rows.length) return { title: "", platform: "m3u", rows };
+  }
+  // CSV: определяем колонки по заголовку
+  const grid = csvParse(t);
+  if (grid.length && grid[0].length >= 2) {
+    const head = grid[0].map(x=>x.toLowerCase());
+    const hasHead = head.some(h=>/title|track|song|name|назван|трек|песн|artist|исполнит/.test(h));
+    let ti = head.findIndex(h=>/title|track|song|назван|трек|песн/.test(h));
+    let ai = head.findIndex(h=>/artist|исполнит/.test(h));
+    const rows = hasHead ? grid.slice(1) : grid;
+    const out = [];
+    if (hasHead && (ti >= 0 || ai >= 0)) {
+      if (ti < 0) ti = ai === 0 ? 1 : 0;
+      if (ai < 0) ai = ti === 0 ? 1 : 0;
+      for (const r of rows) { const title = (r[ti]||"").trim(), artist = (r[ai]||"").trim(); if (title || artist) out.push({ title: title || artist, artist: title ? artist : "" }); }
+    } else if (!hasHead) {
+      // без заголовка: «Название, Исполнитель» (экспорт Spotify) или «Исполнитель, Название»
+      for (const r of rows) { if (!r[0] && !r[1]) continue; out.push({ title: r[0], artist: r[1] || "" }); }
+    }
+    if (out.length) return { title: "", platform: "csv", rows: out };
+  }
+  // TXT: «Исполнитель — Название» построчно
+  const rows = [];
+  for (const line of t.split(/\r?\n/)) {
+    const s = line.trim();
+    if (!s || /^#/.test(s)) continue;
+    const m = /^(.+?)\s+[—–-]\s+(.+)$/.exec(s);
+    if (m) rows.push({ title: m[2].trim(), artist: m[1].trim() });
+    else rows.push({ title: s, artist: "" });
+  }
+  return { title: "", platform: "txt", rows };
+}
+
+async function runImport(){
+  const err = $("#imp-err"); err.textContent = "";
+  const go = $("#imp-go"); const label = go.querySelector(".imp-go-label");
+  const customTitle = $("#imp-title").value.trim();
+  if (STATE.user && STATE.impItems) {
+    go.disabled = true; label.textContent = "Сохраняем…";
+    const ok = await commitImport(STATE.impMeta, STATE.impItems, STATE.impMeta.platform, customTitle);
+    go.disabled = false; label.textContent = "Импортировать";
+    return ok;
+  }
+  go.disabled = true; label.textContent = "Импортируем…";
+  let res = null;
+  if (STATE.impTab === "link") {
+    const url = $("#imp-url").value.trim();
+    if (!url) { err.textContent = "Вставьте ссылку на плейлист"; go.disabled = false; label.textContent = "Импортировать"; return; }
+    res = await api("import-url", { method: "POST", body: { url } });
+  } else if (STATE.impTab === "text") {
+    const text = $("#imp-text").value;
+    if (!text.trim()) { err.textContent = "Вставьте список треков"; go.disabled = false; label.textContent = "Импортировать"; return; }
+    res = await api("import-text", { method: "POST", body: { text, title: customTitle } });
+  } else {
+    err.textContent = "Сначала выберите файл (CSV, TXT, M3U или JSON)";
+    go.disabled = false; label.textContent = "Импортировать"; return;
+  }
+  go.disabled = false; label.textContent = "Импортировать";
+  if (!res || !res.ok) { err.textContent = (res && res.error) || "Не удалось импортировать плейлист"; return; }
+  STATE.impItems = res.items;
+  STATE.impMeta = { title: customTitle || res.title || "Импортированный плейлист", platform: res.platform, sourceUrl: res.sourceUrl || "", cover: "" };
+  if (!$("#imp-title").value.trim()) $("#imp-title").value = STATE.impMeta.title;
+  renderImportPreview();
+}
+
+function renderImportPreview(){
+  const items = STATE.impItems || [];
+  const meta = STATE.impMeta || {title:"", platform:""};
+  const matched = items.filter(i=>i.matched).length;
+  const box = $("#imp-result");
+  const platName = { apple: "Apple Music", deezer: "Deezer", text: "Текст", text_csv: "CSV", csv: "CSV", json: "JSON", m3u: "M3U", txt: "TXT", file: "Файл" }[meta.platform] || "Импорт";
+  box.innerHTML = `
+    <div class="imp-preview">
+      <div class="ip-title">${escapeHtml(meta.title)} <small>${platName} · ${items.length} треков · найдено в каталоге: ${matched}</small></div>
+      <div class="ip-list">
+        ${items.map(it=>`<div class="ip-row"><span class="ip-name"><b>${escapeHtml(it.title)}</b>${it.artist?` <span>— ${escapeHtml(it.artist)}</span>`:""}</span><span class="ip-st ${it.matched?"ok":"no"}">${it.matched?"в каталоге":"нет в каталоге"}</span></div>`).join("")}
+      </div>
+      <div class="imp-summary">
+        <span>${STATE.user ? "Готово к сохранению в ваш личный кабинет" : "Войдите в аккаунт, чтобы плейлист сохранился в облаке и был доступен с любого устройства"}</span>
+        ${STATE.user ? "" : `<button class="btn ghost" style="padding:7px 12px;font-size:13px" data-action="open-login">Войти и сохранить</button>`}
+      </div>
+    </div>`;
+  const go = $("#imp-go"); go.disabled = false;
+  go.querySelector(".imp-go-label").textContent = STATE.user ? "Сохранить в кабинет" : "Импортировать";
+  $("#imp-err").textContent = "";
+}
+
+async function commitImport(meta, items, platform, customTitle){
+  if (!STATE.user || !STATE.token) {
+    STATE.pendingImport = { meta, items, platform };
+    renderImportPreview();
+    $("#imp-err").textContent = "Чтобы сохранить плейлист в личный кабинет, войдите или зарегистрируйтесь.";
+    openAccount(true);
+    return false;
+  }
+  const pl = {
+    id: "pl" + Date.now().toString(36) + Math.random().toString(36).slice(2,6),
+    title: (customTitle || meta.title || "Импортированный плейлист").slice(0, 120),
+    origin: ({apple:"Apple Music",deezer:"Deezer",csv:"CSV",json:"JSON",m3u:"M3U",txt:"TXT",text:"Текст"}[platform] || platform || "Импорт"),
+    sourceUrl: meta.sourceUrl || "",
+    cover: "",
+    items: items.map(it=>({ id: it.id || ("i" + Math.random().toString(36).slice(2,10)), title: it.title, artist: it.artist, matched: !!it.matched, trackId: it.matched ? it.trackId : "" })),
+    createdAt: Date.now()
+  };
+  STATE.userPlaylists.unshift(pl);
+  lsSet(LS.userPl, STATE.userPlaylists);
+  await cloudPush();
+  const matched = playlistMatchedIds(pl).length;
+  STATE.impItems = null; STATE.impMeta = null;
+  if ($("#account-modal").classList.contains("show")) renderAccountBody("login");
+  $("#import-modal").classList.remove("show");
+  STATE.view = "playlist"; STATE.playlist = pl.id;
+  render();
+  toast(`Плейлист «${pl.title}» сохранён в кабинет · в каталоге ${matched} из ${pl.items.length}`);
+  return true;
+}
+
+async function deleteMyPlaylist(id){
+  const p = myPlaylistById(id); if(!p) return;
+  if (!confirm(`Удалить плейлист «${p.title}» из личного кабинета?`)) return;
+  STATE.userPlaylists = STATE.userPlaylists.filter(x=>x.id!==id);
+  lsSet(LS.userPl, STATE.userPlaylists);
+  if (STATE.view === "playlist" && STATE.playlist === id) { STATE.view = "home"; STATE.playlist = null; }
+  render();
+  await cloudPush();
+  toast("Плейлист удалён");
+}
 
 /* ================= theme ================= */
 function hex2rgb(h){ h=h.replace("#",""); if(h.length===3) h=[...h].map(c=>c+c).join(""); const n=parseInt(h,16); return [(n>>16)&255,(n>>8)&255,n&255]; }
@@ -555,6 +1105,21 @@ function renderNav(){
       (STATE.view==="liked" && v==="liked") || (STATE.view==="history" && v==="history");
     b.classList.toggle("active", active);
   });
+  // мои плейлисты (личный кабинет)
+  const my = $("#my-pl-nav");
+  if (my) {
+    if (!STATE.userPlaylists.length) {
+      my.innerHTML = `<div class="side-meta" style="padding:2px 10px 6px">Пока пусто — импортируйте плейлист с другой платформы.</div>`;
+    } else {
+      my.innerHTML = STATE.userPlaylists.map(p=>{
+        const m = playlistMatchedIds(p).length;
+        return `<button class="pl-item ${STATE.view==="playlist"&&STATE.playlist===p.id?"active":""}" data-action="open-pl" data-id="${escapeHtml(p.id)}">
+          <span class="pl-cover">${playlistCoverHtml(p)}</span><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${escapeHtml(p.title)}</span><span class="pl-count" title="Найдено в каталоге из всех">${m}/${(p.items||[]).length}</span>
+        </button>`;
+      }).join("");
+    }
+  }
+  // плейлисты Nova (каталог)
   const pl = $("#pl-nav");
   if(STATE.cat){
     pl.innerHTML = STATE.cat.playlists.map(p=>`
@@ -562,6 +1127,7 @@ function renderNav(){
         <span class="pl-cover"><img src="${escapeHtml(p.cover)}" alt="" loading="lazy"></span><span>${escapeHtml(p.title)}</span>
       </button>`).join("");
   }
+  renderAccountUI();
 }
 
 function viewHome(){
@@ -605,6 +1171,17 @@ function viewHome(){
         <div class="c-sub">${escapeHtml(p.subtitle||"")} · ${p.trackIds.length} треков</div>
       </div>`).join("")}
   </div>
+
+  ${STATE.userPlaylists.length ? `
+  <div class="section-title">Мои плейлисты <a class="more" href="#" data-action="open-import">+ Импортировать</a></div>
+  <div class="row" id="row-mypl">
+    ${STATE.userPlaylists.slice(0,8).map(p=>`
+      <div class="card" data-action="open-pl" data-id="${escapeHtml(p.id)}" role="button" tabindex="0">
+        <div class="cover">${p.cover ? `<img src="${escapeHtml(p.cover)}" alt="" loading="lazy">` : `<span class="pl-cover default" style="width:100%;height:100%;font-size:44px;border-radius:10px">${escapeHtml(String(p.title||"?").trim().charAt(0).toUpperCase()||"?")}</span>`}</div>
+        <div class="c-title">${escapeHtml(p.title)}</div>
+        <div class="c-sub">${escapeHtml(p.origin||"Импорт")} · в каталоге ${playlistMatchedIds(p).length} из ${(p.items||[]).length}</div>
+      </div>`).join("")}
+  </div>` : ""}
 
   <div class="section-title">Популярные треки</div>
   <div class="tracks">${trackRows(popular, "home-popular")}</div>
@@ -688,9 +1265,47 @@ function viewHistory(){
   `;
 }
 
+function viewMyPlaylist(id){
+  const p = myPlaylistById(id);
+  if (!p) { return viewHome(); }
+  const items = Array.isArray(p.items) ? p.items : [];
+  const matchedItems = items.filter(it=>it.matched && trackById(it.trackId));
+  const unmatched = items.filter(it=>!(it.matched && trackById(it.trackId)));
+  const ids = matchedItems.map(it=>it.trackId);
+  const listKey = "mypl:" + p.id;
+  registerList(listKey, ids);
+  const total = ids.reduce((s,id)=>{ const t=trackById(id); return s + (+(t&&t.duration)||0); }, 0);
+  return `
+    <div class="section-head"><h2>${escapeHtml(p.title)}</h2>
+      <span class="meta">${items.length} треков · в каталоге ${ids.length} · ${fmtDur(total)}</span>
+    </div>
+    <p class="pl-note"><span class="badge ${p.origin?"ok":""}">${escapeHtml(p.origin || "Импорт")}</span>
+      ${p.sourceUrl ? ` · <a href="${escapeHtml(p.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">источник</a>` : ""} · добавлен ${new Date(p.createdAt||Date.now()).toLocaleDateString("ru-RU")}</p>
+    <div style="margin-bottom:16px;display:flex;gap:12px;flex-wrap:wrap">
+      <button class="btn primary" data-action="play-my-pl" data-id="${escapeHtml(p.id)}" ${ids.length?"":"disabled style=\"opacity:.5\""}><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.1v13.8c0 .83.9 1.34 1.6.9l11-6.9c.66-.41.66-1.39 0-1.8l-11-6.9c-.7-.44-1.6.07-1.6.9Z"/></svg>Слушать найденное</button>
+      <button class="btn ghost" data-action="my-pl-del" data-id="${escapeHtml(p.id)}">Удалить плейлист</button>
+      <button class="btn ghost" data-action="open-import">Импортировать ещё</button>
+    </div>
+    ${ids.length ? `<div class="tracks" style="background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:8px;margin-bottom:18px">${trackRows(matchedItems.map(it=>trackById(it.trackId)), listKey)}</div>`
+      : `<div class="empty" style="padding:26px 10px"><div class="big">🎧</div><h3>Пока нет треков из этого плейлиста в каталоге Nova</h3><p>Они появятся здесь и станут доступны для прослушивания, как только владелец каталога добавит их.</p></div>`}
+    ${unmatched.length ? `
+      <div class="section-head"><h2 style="font-size:16px">Нет в каталоге</h2><span class="meta">${unmatched.length} из ${items.length}</span></div>
+      <div class="tracks" style="background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:8px">
+        ${unmatched.map(it=>`<div class="track" style="cursor:default;opacity:.72">
+          <span class="track-play"><span class="num dim">•</span></span>
+          <span class="track-cover" style="display:grid;place-items:center;color:var(--muted)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg></span>
+          <div class="track-main"><div class="track-title">${escapeHtml(it.title)}</div><div class="track-artist">${escapeHtml(it.artist||"")}</div></div>
+          <div class="track-album"></div><div class="track-dur"></div>
+          <span class="badge" style="justify-self:end">нет в каталоге</span>
+        </div>`).join("")}
+      </div>` : ""}
+  `;
+}
+
 function viewPlaylist(id){
-  const p = (STATE.cat.playlists||[]).find(x=>x.id===id);
+  const p = (STATE.cat.playlists||[]).find(x=>x.id===id) || myPlaylistById(id);
   if(!p){ STATE.view="home"; return viewHome(); }
+  if (Array.isArray(p.items)) return viewMyPlaylist(p.id);
   const tracks = p.trackIds.map(trackById).filter(Boolean);
   const total = tracks.reduce((s,t)=>s+(+t.duration||0),0);
   return `
@@ -729,7 +1344,7 @@ function playOneFromList(listKey, i){
 function playTrack(id){
   const t = trackById(id);
   if(!t) return;
-  STATE.history.add(id); lsSet(LS.history, [...STATE.history]);
+  STATE.history.add(id); lsSet(LS.history, [...STATE.history]); scheduleSync();
   audio.src = t.src;
   audio.volume = STATE.muted ? 0 : STATE.vol;
   audio.play().then(()=>{ STATE.playing=true; syncPlayingUI(); }).catch(()=>{ toast("Не удалось воспроизвести: файл недоступен"); });
@@ -842,7 +1457,7 @@ function syncPlayer(){
     like.classList.toggle("liked", STATE.liked.has(t.id));
     $("#dur").textContent = fmtDur(t.duration);
   } else {
-    cover.src = "cover-default.svg"; cover.classList.remove("spin"); title.textContent="Ничего не играет"; artist.textContent="Выберите трек из каталога";
+    cover.src = "covers/default.svg"; cover.classList.remove("spin"); title.textContent="Ничего не играет"; artist.textContent="Выберите трек из каталога";
   }
   $("#vol").value = STATE.vol; $("#vol").style.setProperty("--p", (STATE.vol*100)+"%");
   document.querySelector(".v-on").style.display = STATE.muted?"none":"block";
@@ -855,6 +1470,7 @@ function toggleLike(id){
   if(STATE.liked.has(id)){ STATE.liked.delete(id); toast(`«${t.title}» убрано из избранного`); }
   else { STATE.liked.add(id); toast(`«${t.title}» в избранном ♥`); }
   lsSet(LS.liked, [...STATE.liked]);
+  scheduleSync();
   syncPlayer(); render();
 }
 
@@ -886,9 +1502,17 @@ document.addEventListener("click", e=>{
   const a = el.dataset.action;
   switch(a){
     case "nav": switchView(el.dataset.view); break;
-    case "open-pl": STATE.view="playlist"; STATE.playlist=el.dataset.id; render(); break;
-    case "play-pl": { const p=(STATE.cat.playlists||[]).find(x=>x.id===el.dataset.id); if(p){ let ids=p.trackIds.filter(id=>trackById(id)); setQueue(ids,0,true);} break; }
-    case "queue-pl": { const p=(STATE.cat.playlists||[]).find(x=>x.id===el.dataset.id); if(p){ const ids=p.trackIds.filter(id=>trackById(id)); if(!STATE.queue.length){setQueue(ids,0,false);} else { STATE.queue=STATE.queue.concat(ids); } renderQueue(); openQueue(); toast("Добавлено в очередь"); } break; }
+    case "open-pl": STATE.view="playlist"; STATE.playlist=el.dataset.id; $("#theme-pop").classList.add("hidden"); render(); break;
+    case "play-pl": { const p=findPlaylist(el.dataset.id); if(p){ let ids=playlistMatchedIds(p).filter(id=>trackById(id)); if(ids.length) setQueue(ids,0,true); else toast("В этом плейлисте пока нет треков из каталога"); } break; }
+    case "queue-pl": { const p=findPlaylist(el.dataset.id); if(p){ const ids=playlistMatchedIds(p).filter(id=>trackById(id)); if(!STATE.queue.length){setQueue(ids,0,false);} else { STATE.queue=STATE.queue.concat(ids); } renderQueue(); openQueue(); toast("Добавлено в очередь"); } break; }
+    case "play-my-pl": { const p=myPlaylistById(el.dataset.id); if(p){ const ids=playlistMatchedIds(p).filter(id=>trackById(id)); if(ids.length) setQueue(ids,0,true); else toast("Пока нет треков из каталога"); } break; }
+    case "my-pl-del": deleteMyPlaylist(el.dataset.id); break;
+    case "open-account": openAccount(true); break;
+    case "open-login": STATE.pendingImport = { meta: STATE.impMeta || {title:"Импортированный плейлист", sourceUrl:""}, items: STATE.impItems || [], platform: (STATE.impMeta && STATE.impMeta.platform) || "text" }; openAccount(true); break;
+    case "close-modal": e.target.closest(".modal")?.classList.remove("show"); break;
+    case "logout": doLogout(); break;
+    case "open-import": $("#account-modal").classList.remove("show"); openImport(); break;
+    case "import-go": runImport(); break;
     case "play-one": playOneFromList(el.dataset.list, +el.dataset.i); break;
     case "play-list": playList(el.dataset.list, 0); break;
     case "like": e.stopPropagation(); toggleLike(el.dataset.id); break;
@@ -941,7 +1565,49 @@ $("#overlay").addEventListener("click", ()=>{ $("#queue-drawer").classList.remov
 document.addEventListener("click", e=>{
   const pop=$("#theme-pop");
   if(!pop.classList.contains("hidden") && !e.target.closest("#theme-pop") && !e.target.closest("#theme-btn")) pop.classList.add("hidden");
+  // клик по подложке модалки — закрыть
+  if (e.target.classList && e.target.classList.contains("modal")) e.target.classList.remove("show");
+  // ссылки-действия (например, «+ Импортировать» или «Все») — не менять href
+  const aLink = e.target.closest("a[data-action]");
+  if (aLink) e.preventDefault();
+  // вкладки аккаунта
+  const ab = e.target.closest("[data-atab]");
+  if (ab) renderAccountBody(ab.dataset.atab);
+  // вкладки импорта
+  const it = e.target.closest("#imp-tabs [data-itab]");
+  if (it) switchImpTab(it.dataset.itab);
 });
+
+// drag & drop файла импорта
+(function initImportFile(){
+  const file = $("#imp-file"), drop = $("#imp-drop");
+  if (!file || !drop) return;
+  const pick = ()=>file.click();
+  drop.addEventListener("click", pick);
+  drop.addEventListener("keydown", e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); pick(); } });
+  ["dragenter","dragover"].forEach(ev=>drop.addEventListener(ev, e=>{ e.preventDefault(); drop.classList.add("over"); }));
+  ["dragleave","drop"].forEach(ev=>drop.addEventListener(ev, e=>{ e.preventDefault(); drop.classList.remove("over"); }));
+  drop.addEventListener("drop", e=>{ const f=e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; if(f) handleImportFile(f); });
+  file.addEventListener("change", ()=>{ const f=file.files && file.files[0]; if(f) handleImportFile(f); file.value=""; });
+})();
+
+async function handleImportFile(f){
+  const err = $("#imp-err"); err.textContent = "";
+  if (f.size > 3*1024*1024) { err.textContent = "Файл слишком большой (максимум 3 МБ)"; return; }
+  let text = "";
+  try { text = await f.text(); } catch(e){ err.textContent = "Не удалось прочитать файл"; return; }
+  const parsed = parseExportText(text, f.name);
+  const baseTitle = f.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").trim();
+  if (!parsed.rows || !parsed.rows.length) { err.textContent = "В файле не найдено треков — проверьте формат (CSV, TXT, M3U, JSON)"; return; }
+  const go = $("#imp-go"); const label = go.querySelector(".imp-go-label");
+  go.disabled = true; label.textContent = "Импортируем…";
+  const res = await api("import-export", { method: "POST", body: { items: parsed.rows.slice(0,500), title: parsed.title || baseTitle, platform: parsed.platform } });
+  go.disabled = false; label.textContent = "Импортировать";
+  if (!res || !res.ok) { err.textContent = (res && res.error) || "Не удалось импортировать файл"; return; }
+  STATE.impItems = res.items; STATE.impMeta = { title: parsed.title || baseTitle || res.title, platform: res.platform || parsed.platform, sourceUrl: "" };
+  if (!$("#imp-title").value.trim()) $("#imp-title").value = STATE.impMeta.title;
+  renderImportPreview();
+}
 
 /* ================= bootstrap ================= */
 async function loadCatalog(){
@@ -958,7 +1624,8 @@ async function loadCatalog(){
 }
 applyTheme();
 buildSwatches();
-loadCatalog();
+renderAccountUI();
+cloudInit().then(()=>loadCatalog());
 </script>
 </body>
 </html>
