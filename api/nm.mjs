@@ -9,6 +9,9 @@
 //   POST import-url  {url}
 //   POST import-text {text, title}
 //   POST import-export {items:[{title, artist}], title, platform}
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   HttpError, send, readBody, kv, kvGetJson, kvSetJson,
   normEmail, validEmail, hashPassword, verifyPassword, uid, token, hashToken,
@@ -16,17 +19,44 @@ import {
   importFromUrl, importFromText, importFromExport, importFromSongs,
 } from "../lib/core.mjs";
 
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+
 function catalogUrl(req) {
-  const host = req.headers["x-forwarded-host"] || req.headers.host || "localhost";
+  const host = String(req.headers["x-forwarded-host"] || req.headers.host || "localhost").split(",")[0].trim();
   const proto = req.headers["x-forwarded-proto"] || "https";
   return proto + "://" + host + "/catalog.json";
 }
 
+function readCatalogFromDisk() {
+  // catalog.json попадает в бандл функции через vercel.json → functions.includeFiles
+  const candidates = [
+    path.join(process.cwd(), "catalog.json"),
+    path.join(HERE, "..", "catalog.json"),
+    path.join(HERE, "catalog.json"),
+    path.join(process.cwd(), "..", "catalog.json"),
+  ];
+  for (const p of candidates) {
+    try {
+      if (!fs.existsSync(p)) continue;
+      const j = JSON.parse(fs.readFileSync(p, "utf8"));
+      if (j && Array.isArray(j.tracks)) return j.tracks;
+    } catch { /* пробуем следующий путь */ }
+  }
+  return null;
+}
+
 async function loadCatalogTracks(req) {
-  const r = await fetch(catalogUrl(req), { headers: { "Cache-Control": "no-cache" } });
-  if (!r.ok) throw new HttpError(502, "Не удалось прочитать каталог");
-  const j = await r.json();
-  return Array.isArray(j.tracks) ? j.tracks : [];
+  const disk = readCatalogFromDisk();
+  if (disk) return disk;
+  try {
+    const r = await fetch(catalogUrl(req), { headers: { "Cache-Control": "no-cache" } });
+    if (r.ok) {
+      const ct = r.headers.get("content-type") || "";
+      const j = await r.json();
+      if (j && Array.isArray(j.tracks)) return j.tracks;
+    }
+  } catch { /* ниже — понятная ошибка */ }
+  throw new HttpError(502, "Не удалось прочитать каталог треков");
 }
 
 async function issueSession(user) {
