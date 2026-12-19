@@ -1,6 +1,6 @@
 {
   "title": "Nova Музыка",
-  "updated": "2026-12-19 16:30",
+  "updated": "2026-12-19 16:46",
   "tracks": [
     {
       "id": "nocturno-no-2",
@@ -46,6 +46,21 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "sourceUrl": "https://www.jamendo.com/track/764950"
+    },
+    {
+      "id": "volga-boatmen-macleod",
+      "title": "Song of the Volga Boatmen",
+      "artist": "Kevin MacLeod",
+      "album": "Traditional Songs",
+      "genre": "Инструментал",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231d2a55%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a0e1c%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3ES%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3EKEVIN%20MACLEOD%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "volga-boatmen-macleod.ogg",
+      "duration": 61,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": ""
     },
     {
       "id": "old-times-are-rocking",
@@ -153,6 +168,111 @@
       "sourceUrl": ""
     },
     {
+      "id": "vse-govoryat",
+      "title": "Все говорят",
+      "artist": "Давид Медов",
+      "album": "Русская эстрада, 1926",
+      "genre": "Эстрада",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232f2540%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0a14%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%92%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%94%D0%90%D0%92%D0%98%D0%94%20%D0%9C%D0%95%D0%94%D0%9E%D0%92%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "vse-govoryat.ogg",
+      "duration": 166,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "korobushka",
+      "title": "Коробушка",
+      "artist": "Давид Медов",
+      "album": "Русские песни, 1927",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233a2d1a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23120e08%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%9A%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%94%D0%90%D0%92%D0%98%D0%94%20%D0%9C%D0%95%D0%94%D0%9E%D0%92%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "korobushka.ogg",
+      "duration": 181,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "oy-polna-korobushka",
+      "title": "Ой, полна, полна коробушка",
+      "artist": "Давид Медов",
+      "album": "Русские песни, 1927",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232f3a1d%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230e1208%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%9E%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%94%D0%90%D0%92%D0%98%D0%94%20%D0%9C%D0%95%D0%94%D0%9E%D0%92%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "oy-polna-korobushka.ogg",
+      "duration": 183,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "glaza",
+      "title": "Глаза",
+      "artist": "Михаил Вавич",
+      "album": "Русский романс, 1909",
+      "genre": "Романс",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233d1f2e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23120810%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%93%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%9C%D0%98%D0%A5%D0%90%D0%98%D0%9B%20%D0%92%D0%90%D0%92%D0%98%D0%A7%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "glaza.ogg",
+      "duration": 133,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "grust-i-toska",
+      "title": "Грусть и тоска",
+      "artist": "Михаил Вавич",
+      "album": "Русский романс, 1912",
+      "genre": "Романс",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232a1a3a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a0812%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%93%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%9C%D0%98%D0%A5%D0%90%D0%98%D0%9B%20%D0%92%D0%90%D0%92%D0%98%D0%A7%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "grust-i-toska.ogg",
+      "duration": 152,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "na-sopkah-manchzhurii",
+      "title": "На сопках Маньчжурии",
+      "artist": "Михаил Вавич",
+      "album": "Русский романс, 1912",
+      "genre": "Романс",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231b2c46%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a0f18%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%9D%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%9C%D0%98%D0%A5%D0%90%D0%98%D0%9B%20%D0%92%D0%90%D0%92%D0%98%D0%A7%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "na-sopkah-manchzhurii.ogg",
+      "duration": 153,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "trojka",
+      "title": "Тройка",
+      "artist": "Михаил Вавич",
+      "album": "Русский романс, 1908",
+      "genre": "Романс",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233a2d1a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23120e08%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%A2%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%9C%D0%98%D0%A5%D0%90%D0%98%D0%9B%20%D0%92%D0%90%D0%92%D0%98%D0%A7%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "trojka.ogg",
+      "duration": 151,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "utro-tumannoe",
       "title": "Утро туманное",
       "artist": "Михаил Вавич",
@@ -183,6 +303,36 @@
       "sourceUrl": ""
     },
     {
+      "id": "umer-bednyaga",
+      "title": "Умер бедняга в больнице военной",
+      "artist": "Надежда Плевицкая",
+      "album": "Русские народные песни",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231f1630%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230b0812%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%A3%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%9D%D0%90%D0%94%D0%95%D0%96%D0%94%D0%90%20%D0%9F%D0%9B%D0%95%D0%92%D0%98%D0%A6%D0%9A%D0%90%D0%AF%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "umer-bednyaga.ogg",
+      "duration": 189,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "haz-bulat",
+      "title": "Хазъ-Булатъ (черкесская баллада)",
+      "artist": "Надежда Плевицкая",
+      "album": "Русские песни",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233a2416%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23140c08%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%A5%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%9D%D0%90%D0%94%D0%95%D0%96%D0%94%D0%90%20%D0%9F%D0%9B%D0%95%D0%92%D0%98%D0%A6%D0%9A%D0%90%D0%AF%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "haz-bulat.mp3",
+      "duration": null,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "vesna-krasna",
       "title": "Весна-красна",
       "artist": "Русская народная песня",
@@ -195,6 +345,21 @@
       "added": "2026-12-19",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": ""
+    },
+    {
+      "id": "galitsijskie-polya",
+      "title": "Галицийские поля",
+      "artist": "Русская народная песня",
+      "album": "Народные песни",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2320403a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a1412%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%93%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%90%D0%AF%20%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%9D%D0%90%D0%AF%20%D0%9F%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "galitsijskie-polya.ogg",
+      "duration": 126,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
       "sourceUrl": ""
     },
     {
@@ -213,6 +378,21 @@
       "sourceUrl": ""
     },
     {
+      "id": "ufa",
+      "title": "Уфа",
+      "artist": "Русская народная песня",
+      "album": "Народные песни",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2328334a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c1018%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%A3%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%90%D0%AF%20%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%9D%D0%90%D0%AF%20%D0%9F%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "ufa.ogg",
+      "duration": 153,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "kalinka",
       "title": "Калинка",
       "artist": "Русский народный ансамбль",
@@ -221,6 +401,21 @@
       "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231f3a2c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a140f%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%9A%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%98%D0%99%20%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%9D%D0%AB%D0%99%20%D0%90%3C%2Ftext%3E%3C%2Fsvg%3E",
       "src": "kalinka.ogg",
       "duration": 212,
+      "plays": 0,
+      "added": "2026-12-19",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "ach-ty-vania",
+      "title": "Ах ты, Ваня!",
+      "artist": "Фёдор Шаляпин",
+      "album": "Русские народные песни",
+      "genre": "Народная песня",
+      "cover": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231f3a2c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a140f%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.8%22%20cy%3D%22.18%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.32%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23r%29%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2278%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%2282%22%20r%3D%2238%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.22%22%2F%3E%3Cpath%20d%3D%22M0%20300%20Q%20100%20252%20200%20292%20T%20400%20280%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.2%22%2F%3E%3Cpath%20d%3D%22M0%20332%20Q%20120%20288%20220%20326%20T%20400%20312%20V400%20H0Z%22%20fill%3D%22%23000000%22%20fill-opacity%3D%22.26%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%22232%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%22126%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.94%22%20letter-spacing%3D%22-4%22%3E%D0%90%3C%2Ftext%3E%3Ctext%20x%3D%2236%22%20y%3D%22354%22%20font-family%3D%22Inter%2CSegoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.74%22%20letter-spacing%3D%223%22%3E%D0%A4%D0%81%D0%94%D0%9E%D0%A0%20%D0%A8%D0%90%D0%9B%D0%AF%D0%9F%D0%98%D0%9D%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "src": "ach-ty-vania.ogg",
+      "duration": 176,
       "plays": 0,
       "added": "2026-12-19",
       "license": "Public domain",
@@ -321,7 +516,19 @@
         "ty-sorvala-tsvetok",
         "kak-u-nashih-u-vorot",
         "vesna-krasna",
-        "arifmetika"
+        "arifmetika",
+        "glaza",
+        "grust-i-toska",
+        "trojka",
+        "na-sopkah-manchzhurii",
+        "ach-ty-vania",
+        "umer-bednyaga",
+        "haz-bulat",
+        "vse-govoryat",
+        "korobushka",
+        "oy-polna-korobushka",
+        "galitsijskie-polya",
+        "ufa"
       ]
     },
     {
@@ -333,7 +540,11 @@
         "utro-tumannoe",
         "leti-leti",
         "ochi-chernie",
-        "ty-sorvala-tsvetok"
+        "ty-sorvala-tsvetok",
+        "glaza",
+        "grust-i-toska",
+        "trojka",
+        "na-sopkah-manchzhurii"
       ]
     },
     {
@@ -346,7 +557,16 @@
         "dubinushka",
         "kalinka",
         "kak-u-nashih-u-vorot",
-        "vesna-krasna"
+        "vesna-krasna",
+        "vse-govoryat",
+        "korobushka",
+        "oy-polna-korobushka",
+        "galitsijskie-polya",
+        "ufa",
+        "umer-bednyaga",
+        "haz-bulat",
+        "ach-ty-vania",
+        "volga-boatmen-macleod"
       ]
     },
     {
