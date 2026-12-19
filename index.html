@@ -1457,7 +1457,7 @@ function syncPlayer(){
     like.classList.toggle("liked", STATE.liked.has(t.id));
     $("#dur").textContent = fmtDur(t.duration);
   } else {
-    cover.src = "covers/default.svg"; cover.classList.remove("spin"); title.textContent="Ничего не играет"; artist.textContent="Выберите трек из каталога";
+    cover.src = "cover-default.svg"; cover.classList.remove("spin"); title.textContent="Ничего не играет"; artist.textContent="Выберите трек из каталога";
   }
   $("#vol").value = STATE.vol; $("#vol").style.setProperty("--p", (STATE.vol*100)+"%");
   document.querySelector(".v-on").style.display = STATE.muted?"none":"block";
