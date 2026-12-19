@@ -1,4 +1,9 @@
 {
+  "functions": {
+    "api/nm.mjs": {
+      "includeFiles": "catalog.json"
+    }
+  },
   "headers": [
     {
       "source": "/catalog.json",
